@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ระบบรับบริจาค - มหาวิทยาลัยสงขลานครินทร์ วิทยาเขตปัตตานี</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="https://www.psu.ac.th/images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="images/pnpsu_donate.png" alt="PSU Logo" height="40">
+                <!-- <span class="ms-2">ระบบรับบริจาค ม.อ. ปัตตานี</span> -->
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">หน้าหลัก</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">โครงการ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#donors">ผู้บริจาค</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">ติดต่อเรา</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link donate-highlight" href="#projects">บริจาค</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="hero-title">ร่วมสร้างโอกาสทางการศึกษา</h1>
+                    <p class="hero-subtitle">การบริจาคของท่านจะช่วยสร้างโอกาสทางการศึกษาให้กับเยาวชนในพื้นที่จังหวัดชายแดนภาคใต้</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">บริจาคเลย</a>
+                        <a href="#contact" class="btn btn-outline-light ms-3">ติดต่อเรา</a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image">
+                        <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="นักเรียนในพื้นที่จังหวัดชายแดนภาคใต้" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+                <path fill="#ffffff" fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,149.3C960,160,1056,160,1152,138.7C1248,117,1344,75,1392,53.3L1440,32L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Counter Section -->
+    <section class="counter-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="counter-box">
+                        <h2>ยอดบริจาคทั้งหมด</h2>
+                        <h3 id="totalDonation">2,500,000 บาท</h3>
+                        <div class="progress mt-3">
+                            <div class="progress-bar" role="progressbar" style="width: 50%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">50%</div>
+                        </div>
+                        <p class="mt-2">เป้าหมาย 5,000,000 บาท</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="counter-box">
+                        <h2>จำนวนผู้บริจาค</h2>
+                        <h3 id="donorCount">350 คน</h3>
+                        <div class="counter-icons">
+                            <div class="counter-icon">
+                                <i class="fas fa-user-graduate"></i>
+                                <span>นักศึกษา</span>
+                            </div>
+                            <div class="counter-icon">
+                                <i class="fas fa-user-tie"></i>
+                                <span>บุคลากร</span>
+                            </div>
+                            <div class="counter-icon">
+                                <i class="fas fa-building"></i>
+                                <span>องค์กร</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="counter-box">
+                        <h2>โครงการที่ได้รับการสนับสนุน</h2>
+                        <h3 id="projectCount">3 โครงการ</h3>
+                        <p class="mt-3">ทุนการศึกษา, ซ่อมแซมห้องสมุด, อุปกรณ์การเรียน</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-12 text-center">
+                    <h2 class="section-title">โครงการที่ต้องการการสนับสนุน</h2>
+                    <p class="section-subtitle">ร่วมเป็นส่วนหนึ่งในการพัฒนาการศึกษาในพื้นที่จังหวัดชายแดนภาคใต้</p>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1122&q=80" alt="ทุนการศึกษาเพื่อน้อง">
+                            <div class="project-badge">เร่งด่วน</div>
+                        </div>
+                        <div class="project-content">
+                            <h3>ทุนการศึกษาเพื่อน้อง</h3>
+                            <p>สนับสนุนทุนการศึกษาให้กับนักเรียนที่ขาดแคลนทุนทรัพย์ในพื้นที่จังหวัดชายแดนภาคใต้ เพื่อสร้างโอกาสทางการศึกษาและอนาคตที่ดี</p>
+                            <div class="project-progress">
+                                <div class="progress">
+                                    <div class="progress-bar" role="progressbar" style="width: 75%" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                                <div class="progress-text">
+                                    <span>1,500,000 บาท</span>
+                                    <span>เป้าหมาย 2,000,000 บาท</span>
+                                </div>
+                            </div>
+                            <button class="btn btn-primary donate-btn" data-project="ทุนการศึกษาเพื่อน้อง">บริจาค</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="ซ่อมแซมห้องสมุด">
+                        </div>
+                        <div class="project-content">
+                            <h3>ซ่อมแซมห้องสมุด</h3>
+                            <p>ปรับปรุงและซ่อมแซมห้องสมุดโรงเรียนในพื้นที่ห่างไกล เพื่อให้นักเรียนมีแหล่งเรียนรู้ที่ทันสมัยและเข้าถึงหนังสือที่มีคุณภาพ</p>
+                            <div class="project-progress">
+                                <div class="progress">
+                                    <div class="progress-bar" role="progressbar" style="width: 40%" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                                <div class="progress-text">
+                                    <span>600,000 บาท</span>
+                                    <span>เป้าหมาย 1,500,000 บาท</span>
+                                </div>
+                            </div>
+                            <button class="btn btn-primary donate-btn" data-project="ซ่อมแซมห้องสมุด">บริจาค</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1172&q=80" alt="อุปกรณ์การเรียน">
+                        </div>
+                        <div class="project-content">
+                            <h3>อุปกรณ์การเรียน</h3>
+                            <p>จัดหาอุปกรณ์การเรียนที่จำเป็นให้กับโรงเรียนในพื้นที่ห่างไกล เช่น คอมพิวเตอร์ อุปกรณ์วิทยาศาสตร์ และสื่อการเรียนการสอน</p>
+                            <div class="project-progress">
+                                <div class="progress">
+                                    <div class="progress-bar" role="progressbar" style="width: 25%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                                <div class="progress-text">
+                                    <span>375,000 บาท</span>
+                                    <span>เป้าหมาย 1,500,000 บาท</span>
+                                </div>
+                            </div>
+                            <button class="btn btn-primary donate-btn" data-project="อุปกรณ์การเรียน">บริจาค</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Thank You Section -->
+    <section class="thank-you-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="thank-you-box">
+                        <div class="thank-you-icon text-center">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h2 class="text-center">ขอบคุณสำหรับการบริจาค</h2>
+                        <p class="lead text-center">การบริจาคของท่านมีความหมายอย่างยิ่งต่อการพัฒนาการศึกษาในพื้นที่จังหวัดชายแดนภาคใต้</p>
+                        
+                        <div class="donation-received text-center">
+                            <h3>ยอดบริจาคที่ได้รับแล้ว</h3>
+                            <h2 class="donation-amount">2,500,000 บาท</h2>
+                        </div>
+                        
+                        <div class="blessing-message">
+                            "ขออำนาจคุณพระศรีรัตนตรัยและสิ่งศักดิ์สิทธิ์ทั้งหลายในสากลโลก โปรดดลบันดาลให้ท่านและครอบครัวประสบแต่ความสุข ความเจริญ มีสุขภาพแข็งแรง และสัมฤทธิ์ผลในสิ่งอันพึงปรารถนาทุกประการ ด้วยอานิสงส์แห่งการบริจาคทานในครั้งนี้"
+                        </div>
+                        
+                        <p class="tax-note text-center">
+                            <i class="fas fa-info-circle me-2"></i>
+                            การบริจาคนี้สามารถนำไปลดหย่อนภาษีได้ 2 เท่า ตามประกาศกระทรวงการคลัง
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recent Donors Section -->
+    <section id="donors" class="recent-donors">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-12 text-center">
+                    <h2 class="section-title">ผู้บริจาคล่าสุด</h2>
+                    <p class="section-subtitle">ขอขอบคุณทุกท่านที่ร่วมเป็นส่วนหนึ่งในการสนับสนุนการศึกษา</p>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="donor-filters mb-4">
+                        <div class="input-group">
+                            <input type="text" id="donorSearch" class="form-control" placeholder="ค้นหาชื่อผู้บริจาค...">
+                            <div class="input-group-append">
+                                <button class="btn btn-primary" type="button">
+                                    <i class="fas fa-search"></i> ค้นหา
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="filter-buttons mt-3">
+                            <button class="btn btn-sm active" data-filter="all">ทั้งหมด</button>
+                            <button class="btn btn-sm" data-filter="ทุนการศึกษาเพื่อน้อง">ทุนการศึกษา</button>
+                            <button class="btn btn-sm" data-filter="ซ่อมแซมห้องสมุด">ห้องสมุด</button>
+                            <button class="btn btn-sm" data-filter="อุปกรณ์การเรียน">อุปกรณ์การเรียน</button>
+                        </div>
+                    </div>
+                    
+                    <div class="donors-container">
+                        <div id="donorsList" class="donors-list">
+                            <!-- จะถูกเติมด้วย JavaScript -->
+                        </div>
+                        
+                        <div class="text-center mt-4">
+                            <button id="showMoreDonors" class="btn btn-outline-primary">
+                                <i class="fas fa-plus-circle me-2"></i> แสดงเพิ่มเติม
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-12 text-center">
+                    <h2 class="section-title">ติดต่อเรา</h2>
+                    <p class="section-subtitle">หากมีข้อสงสัยหรือต้องการข้อมูลเพิ่มเติม สามารถติดต่อเราได้ตามช่องทางด้านล่าง</p>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-5 mb-4">
+                    <div class="contact-info">
+                        <h3>ข้อมูลการติดต่อ</h3>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>ที่อยู่</h4>
+                                <p>มหาวิทยาลัยสงขลานครินทร์ วิทยาเขตปัตตานี<br>181 ถ.เจริญประดิษฐ์ ต.รูสะมิแล<br>อ.เมือง จ.ปัตตานี 94000</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>โทรศัพท์</h4>
+                                <p>073-313-928-50</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>อีเมล</h4>
+                                <p>donation@psu.ac.th</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>เวลาทำการ</h4>
+                                <p>จันทร์ - ศุกร์: 08:30 - 16:30 น.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="social-links mt-4">
+                            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-line"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-7">
+                    <div class="contact-form">
+                        <h3>ส่งข้อความถึงเรา</h3>
+                        
+                        <form>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="name" class="form-label">ชื่อ-นามสกุล</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="email" class="form-label">อีเมล</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="subject" class="form-label">เรื่อง</label>
+                                <input type="text" class="form-control" id="subject" required>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="message" class="form-label">ข้อความ</label>
+                                <textarea class="form-control" id="message" rows="5" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-paper-plane me-2"></i> ส่งข้อความ
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h4>เกี่ยวกับเรา</h4>
+                    <p>มหาวิทยาลัยสงขลานครินทร์ วิทยาเขตปัตตานี มุ่งมั่นในการพัฒนาการศึกษาและคุณภาพชีวิตของประชาชนในพื้นที่จังหวัดชายแดนภาคใต้</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 mb-4">
+                    <h4>ลิงก์ที่เกี่ยวข้อง</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://www.psu.ac.th" target="_blank">เว็บไซต์มหาวิทยาลัย</a></li>
+                        <li><a href="https://www.psu.ac.th/th/vision" target="_blank">วิสัยทัศน์และพันธกิจ</a></li>
+                        <li><a href="#projects">โครงการที่ต้องการการสนับสนุน</a></li>
+                        <li><a href="#donors">รายชื่อผู้บริจาค</a></li>
+                        <li><a href="#contact">ติดต่อเรา</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-4 mb-4">
+                    <h4>ข้อมูลการบริจาค</h4>
+                    <p>ชื่อบัญชี: มหาวิทยาลัยสงขลานครินทร์ (เพื่อการบริจาค)</p>
+                    <p>เลขที่บัญชี: 565-2-45084-7</p>
+                    <p>ธนาคาร: ไทยพาณิชย์ สาขามหาวิทยาลัยสงขลานครินทร์</p>
+                    <p>Swift Code: SICOTHBK</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom text-center">
+                <p>&copy; 2023 มหาวิทยาลัยสงขลานครินทร์ วิทยาเขตปัตตานี. สงวนลิขสิทธิ์.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Donation Modal -->
+    <div class="modal fade" id="donationModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        <i class="fas fa-hand-holding-heart me-2"></i>
+                        บริจาคให้โครงการ <span id="projectName"></span>
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <div class="donation-qr">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/QR_code_for_mobile_English_Wikipedia.svg" alt="QR Code สำหรับการบริจาค" class="img-fluid">
+                    </div>
+                    
+                    <div class="donation-info mt-4">
+                        <h4>ข้อมูลการโอนเงิน</h4>
+                        <p>ชื่อบัญชี: มหาวิทยาลัยสงขลานครินทร์ (เพื่อการบริจาค)</p>
+                        <p>เลขที่บัญชี: 565-2-45084-7</p>
+                        <p>ธนาคาร: ไทยพาณิชย์ สาขามหาวิทยาลัยสงขลานครินทร์</p>
+                        
+                        <div class="donation-note mt-3">
+                            <i class="fas fa-info-circle me-2"></i>
+                            กรุณาระบุชื่อโครงการที่ต้องการบริจาคในหมายเหตุการโอนเงิน เพื่อให้เราสามารถจัดสรรเงินบริจาคได้ตรงตามความประสงค์ของท่าน
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">ปิด</button>
+                    <a href="#contact" class="btn btn-primary" data-bs-dismiss="modal">
+                        <i class="fas fa-question-circle me-2"></i>
+                        สอบถามข้อมูลเพิ่มเติม
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
